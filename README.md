@@ -81,7 +81,7 @@ ODA is an Excel add-in from HMX that runs an SOP Map (a cognitive map of Goals, 
 
 ## License and credits
 
-Copyright © 2026 HMX Corporation and 9D Analytics. Released under the [MIT License](LICENSE).
+Copyright © 2026 9D Analytics and HMX Corporation. Released under the [MIT License](LICENSE).
 
 The Analysis and Improvement Methodology (AIM) workbook was originally developed by Zdenko (Cello) Vitasovic.
 
