@@ -12,16 +12,16 @@ It is written for:
 
 ---
 
-## The idea in one paragraph
+## The main idea
 
 AIM is systems thinking applied to utility improvement: it helps an organization understand how its organization, workforce, processes, technology and change management interact, and where a process falls short. ODA takes the next step. It turns that understanding into **explicit, explainable reasoning that runs while the process operates**: it evaluates live operating data against the SOP's goals, flags the situations that put those goals at risk, and recommends the SOP response, with every step inspectable by a qualified operator.
 
 > **AIM provides a framework for understanding and improving the system.**
-> **ODA provides a mechanism for reasoning about the system while it operates.**
+> **ODA provides a mechanism for capturing your SIPs then reasoning about the system while it operates.**
 
-## Why this matters
+## Application and use
 
-Most improvement efforts focus on the process itself. The next step is improving the **quality, consistency and explainability of the decisions** that the process supports. That creates a clear distinction between:
+Most improvement efforts focus on the process itself. The next step is realizing the process for improving the **quality, consistency and explainability of the decisions** that the process supports. That creates a clear distinction between:
 
 - conventional digital transformation (digitizing existing work),
 - AI-enabled automation (acting without transparent reasoning), and
@@ -75,7 +75,7 @@ The BPS operating data in the workbook is illustrative, not data from a specific
 
 ## HMX Operations Decision Advisor
 
-ODA is an Excel add-in from HMX that runs an SOP Map (a cognitive map of Goals, Situations and Actions) directly against Excel tables. Its feature pages (SOP Builder, Goal Scorecard, Situation Explainer, Causal Viewer, Action Recommender and Consequence Preview) explain what fired, why, and what the SOP says to do next.
+ODA is an Excel add-in from HMX that runs an SOP Map (a cognitive map of Goals, Situations and Actions) directly against Excel tables. Its feature pages (SOP Builder, Goal Scorecard, Situation Explainer, and Causal Viewer) explain what fired, why, and what the SOP says to do next.
 
 **Get it on Microsoft Marketplace:** https://marketplace.microsoft.com/en-us/product/wa200012569
 
@@ -85,4 +85,4 @@ Copyright © 2026 HMX Corporation and 9D Analytics. Released under the [MIT Lice
 
 The Analysis and Improvement Methodology (AIM) workbook was originally developed by Zdenko (Cello) Vitasovic.
 
-HMX Operations Decision Advisor is a separate commercial product of HMX Corporation and is not covered by this license.
+HMX Operations Decision Advisor is an Excel Add-in created by HMX Corporation and can be used freely to explore SOP Maps.
